@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Randomica app: dice, coin flip, wheel &amp; tarot | One Tap Core</title>
+<meta name="description" content="Randomica is a free Android app in pixel art: flip a coin, roll dice, spin the wheel, draw random numbers, split into teams, plus a daily horoscope and tarot.">
+<link rel="canonical" href="https://artunx.github.io/randomica/en/">
+<link rel="alternate" hreflang="it" href="https://artunx.github.io/randomica/">
+<link rel="alternate" hreflang="en" href="https://artunx.github.io/randomica/en/">
+<link rel="alternate" hreflang="x-default" href="https://artunx.github.io/randomica/en/">
+<meta name="theme-color" content="#201957">
+<link rel="icon" type="image/png" sizes="48x48" href="../img/icona-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../img/icona-192.png">
+<link rel="apple-touch-icon" href="../img/icona-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Randomica">
+<meta property="og:title" content="Randomica app: dice, coin flip, wheel &amp; tarot | One Tap Core">
+<meta property="og:description" content="Randomica is a free Android app in pixel art: flip a coin, roll dice, spin the wheel, draw random numbers, split into teams, plus a daily horoscope and tarot.">
+<meta property="og:url" content="https://artunx.github.io/randomica/en/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:image" content="https://artunx.github.io/randomica/img/en/copertina.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Randomica, Android app: let chance decide">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "@id": "https://artunx.github.io/randomica/#app", "name": "Randomica", "description": "Randomica is a free Android app in pixel art: flip a coin, roll dice, spin the wheel, draw random numbers, split into teams, plus a daily horoscope and tarot.", "url": "https://artunx.github.io/randomica/en/", "inLanguage": "en", "operatingSystem": "Android 7.0+", "applicationCategory": "EntertainmentApplication", "installUrl": "https://play.google.com/store/apps/details?id=com.onetapcore.randomica", "sameAs": ["https://play.google.com/store/apps/details?id=com.onetapcore.randomica"], "datePublished": "2026-11-08", "image": "https://artunx.github.io/randomica/img/icona-192.png", "screenshot": ["https://artunx.github.io/randomica/img/en/hub.png", "https://artunx.github.io/randomica/img/en/dadi.png", "https://artunx.github.io/randomica/img/en/ruota.png", "https://artunx.github.io/randomica/img/en/oroscopo.png"], "featureList": ["Heads or Tails", "Dice", "Answer Orb", "Crystal Ball", "Number Draw", "Spin the Wheel", "Draw a Card", "Teams & Turns", "Out of a Hat", "Draw Straws", "Daily horoscope", "Tarot", "Crystals"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "url": "https://play.google.com/store/apps/details?id=com.onetapcore.randomica"}, "author": {"@type": "Person", "name": "One Tap Core", "url": "https://play.google.com/store/apps/developer?id=One+Tap+Core"}}</script>
+<style>
+@font-face{font-family:pixel;src:url(../font/pixel.woff2) format('woff2');font-display:swap}
+@font-face{font-family:pixel-b;src:url(../font/pixel-b.woff2) format('woff2');font-display:swap}
+@font-face{font-family:logo;src:url(../font/logo.woff2) format('woff2');font-display:swap}
+:root,.m-classic{--sopra:#201957;--sotto:#08071b;--testo:#f6efe0;--tenue:#9690d4;--vivo:#ffe39a;--bordo:#050410;--carta:#2a2463;--carta-hi:#50489c;--carta-lo:#141039;--campo:#0c0a25;--acc:#f2c14e;--acc-hi:#ffe39a;--acc-lo:#9c6d1c;--acc-testo:#3d2a0e;--rombo:#2b2467}
+.m-emerald{--sopra:#072319;--sotto:#020403;--testo:#ece2cb;--tenue:#a5967a;--vivo:#fff2c6;--bordo:#020403;--carta:#121a16;--carta-hi:#c3922c;--carta-lo:#060a08;--campo:#04170f;--acc:#c3922c;--acc-hi:#f4da8e;--acc-lo:#704c13;--acc-testo:#020403;--rombo:#1c2f1b}
+.m-neon{--sopra:#0b0814;--sotto:#1c1531;--testo:#f8faff;--tenue:#959cb0;--vivo:#d2fbff;--bordo:#050309;--carta:#1c1531;--carta-hi:#22e6ff;--carta-lo:#0b0814;--campo:#0b0814;--acc:#ff2bd6;--acc-hi:#ffc7f5;--acc-lo:#8a1675;--acc-testo:#2c0828;--rombo:#0d1e2c}
+.m-arcane{--sopra:#2b1638;--sotto:#170a1c;--testo:#e6dcc3;--tenue:#ae9f9a;--vivo:#a6efc6;--bordo:#0d0610;--carta:#170a1c;--carta-hi:#b08a4a;--carta-lo:#0d0610;--campo:#0d0610;--acc:#2fae7a;--acc-hi:#a6efc6;--acc-lo:#1b7350;--acc-testo:#071f18;--rombo:#3a233a}
+.m-cosmos{--sopra:#220e2e;--sotto:#03040a;--testo:#eef2f9;--tenue:#acb7cb;--vivo:#7fe6d6;--bordo:#03040a;--carta:#1f2636;--carta-hi:#cfd7e5;--carta-lo:#3b465d;--campo:#080b17;--acc:#a088ff;--acc-hi:#e8e1ff;--acc-lo:#5c3cc6;--acc-testo:#1c1142;--rombo:#301e3d}
+.m-candy{--sopra:#dac8ff;--sotto:#ffc4dc;--testo:#6e1c47;--tenue:#773b5e;--vivo:#8c2857;--bordo:#fffbf6;--carta:#ffe4ef;--carta-hi:#fffbf6;--carta-lo:#f2709f;--campo:#8fe3c8;--acc:#a8285f;--acc-hi:#d2457c;--acc-lo:#6e1c47;--acc-testo:#fffbf6;--rombo:#e0b4e9}
+.m-brass{--sopra:#2f1d12;--sotto:#0d0806;--testo:#f4e6c8;--tenue:#b39a72;--vivo:#f2e6a6;--bordo:#0d0806;--carta:#47170f;--carta-hi:#ddc977;--carta-lo:#2b0e0c;--campo:#22150d;--acc:#c9a24a;--acc-hi:#f2e6a6;--acc-lo:#a08228;--acc-testo:#22150d;--rombo:#3b2919}
+.m-paper{--sopra:#f7f1e5;--sotto:#e3d6bc;--testo:#2e2a26;--tenue:#4a433c;--vivo:#834734;--bordo:#efe6d4;--carta:#e6cc9c;--carta-hi:#f7f1e5;--carta-lo:#b88a52;--campo:#e3d6bc;--acc:#84402c;--acc-hi:#a8533a;--acc-lo:#5e2c1f;--acc-testo:#fffcf5;--rombo:#ecdfcc}
+.m-obsidian{--sopra:#09070b;--sotto:#4e0e0c;--testo:#f0e4d5;--tenue:#be9854;--vivo:#ffdc8a;--bordo:#09070b;--carta:#312b33;--carta-hi:#655a5d;--carta-lo:#1c181f;--campo:#120f15;--acc:#bf3418;--acc-hi:#ffdc8a;--acc-lo:#bf3418;--acc-testo:#fff3ca;--rombo:#1d191d}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font:20px/1.45 pixel,ui-monospace,Consolas,monospace;overflow-wrap:break-word}
+img{display:block;max-width:100%;height:auto;image-rendering:pixelated}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,p,dl,dd{margin:0}
+h1,h2,h3,dt,.pulsante,.motto{font-family:pixel-b,pixel,ui-monospace,monospace;font-weight:400}
+h1,h2{text-wrap:balance}
+h2{font-size:32px;line-height:1.1}
+h3{font-size:24px;line-height:1.15}
+a{color:inherit;text-underline-offset:4px}
+.icona,.moneta{--w:48px;display:block;width:var(--w);height:var(--w);background-image:var(--icone);background-position:calc(var(--c)*var(--w)*-1) 0;background-size:calc(var(--w)*13);image-rendering:pixelated}
+.logo{white-space:nowrap}
+.intro{font-size:24px;line-height:1.4}
+.piccolo,.nota,footer{font-size:18px}
+.moneta{background-image:url(../img/monete.png);background-size:calc(var(--w)*9)}
+.pulsante{display:inline-block;padding:14px 26px;font-size:24px;line-height:28px;text-decoration:none;text-align:center}
+.breve div{display:grid;grid-template-columns:160px 1fr;gap:4px 16px;padding:10px 0}
+.collegamenti{display:flex;flex-wrap:wrap;gap:0 24px}
+.collegamenti a,.lingua{display:inline-flex;align-items:center;min-height:48px}
+@media(max-width:860px){body{font-size:18px}.intro{font-size:20px}h3{font-size:20px}.piccolo,.nota,footer{font-size:16px}}
+@media(max-width:480px){.breve div{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+body{background:#08071b;color:var(--testo)}
+main,footer{max-width:1440px;margin:0 auto}
+.muro{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.muro li{position:relative;background:var(--sotto);color:var(--testo);overflow:hidden;display:flex;flex-direction:column}
+.muro li>img{align-self:center;flex:none;width:360px;max-width:none;height:424px;object-fit:cover;object-position:top}
+.targa{flex:1;padding:18px 20px 24px;background:var(--campo);border-top:4px solid var(--carta-hi)}
+.targa h3{color:var(--vivo)}
+.targa p{margin-top:6px}
+.apertura{grid-column:span 2;justify-content:center;padding:24px 56px 40px;background:var(--sopra)!important;isolation:isolate}
+.apertura::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--rombo);-webkit-mask:url(../img/rombi.png);mask:url(../img/rombi.png)}
+.apertura header{position:absolute;top:8px;right:24px}
+.logo{display:block;font:400 80px/80px logo,monospace;letter-spacing:-4px;margin-left:-4px;text-transform:uppercase;color:var(--acc);
+ background:linear-gradient(var(--acc-hi) 40%,color-mix(in srgb,var(--acc-hi),var(--acc) 60%) 40% 52%,var(--acc) 52% 66%,#c9962a 66%);
+ -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+ filter:drop-shadow(5px 0 var(--bordo)) drop-shadow(-5px 0 var(--bordo)) drop-shadow(0 5px var(--bordo)) drop-shadow(0 -5px var(--bordo))}
+.motto{display:block;margin:20px 0 20px;font-size:32px;line-height:36px}
+.intro{max-width:26em}
+.dieci{margin:36px 0 0;font-size:32px;color:var(--vivo)}
+.pulsante{align-self:flex-start;margin-top:28px;background:var(--acc);color:var(--acc-testo);box-shadow:inset 0 4px var(--acc-hi),inset 4px 0 var(--acc-hi),inset 0 -4px var(--acc-lo),inset -4px 0 var(--acc-lo),0 -4px var(--bordo),0 4px var(--bordo),4px 0 var(--bordo),-4px 0 var(--bordo),0 8px var(--bordo)}
+.pulsante:hover{background:var(--acc-hi)}
+.pulsante:active{transform:translateY(4px)}
+.piccolo{margin-top:20px;color:var(--tenue)}
+:focus-visible{outline:4px solid var(--vivo);outline-offset:4px}
+section{padding:64px 56px}
+h2{margin-bottom:24px}
+.cielo{background:#efe0b9;color:#1d1a24}
+.cielo h2,.cielo h3{color:#a5331f}
+.stelle{display:grid;grid-template-columns:repeat(3,368px);justify-content:space-between;gap:32px}
+.stelle img{width:100%;height:420px;object-fit:none;object-position:top;border:4px solid #1d1a24}
+.stelle h3{margin:16px 0 6px}
+.nota{margin-top:28px;max-width:62em}
+.temi{background:var(--sopra)}
+.temi h2,.coppia h2,dt{color:var(--vivo)}
+.monete{display:grid;grid-template-columns:repeat(9,1fr);gap:16px;margin-top:28px;text-align:center}
+.monete .moneta{--w:96px;margin:0 auto 8px}
+.coppia{display:grid;grid-template-columns:1fr 1fr;gap:56px;background:var(--sotto)}
+.breve div{border-top:4px solid var(--carta)}
+.breve div:first-child{border:0;padding-top:0}
+footer{padding:16px 56px 40px;color:var(--tenue)}
+@media(max-width:1280px){.stelle{grid-template-columns:repeat(3,minmax(0,1fr))}.muro{grid-template-columns:repeat(2,minmax(0,1fr))}.muro li>img{width:100%;height:auto;aspect-ratio:360/424}.monete{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}}
+@media(max-width:760px){
+ .muro,.stelle,.coppia{grid-template-columns:minmax(0,1fr)}
+ .apertura{grid-column:auto;padding:64px 16px 40px}
+ .muro li:not(.apertura)>img{aspect-ratio:360/400}
+ .targa{padding:16px 16px 28px}
+ section{padding:40px 16px}.stelle img{object-fit:cover}.dieci{font-size:24px}footer{padding:16px 16px 40px}
+ .monete{grid-template-columns:repeat(3,1fr)}.monete .moneta{--w:72px}
+ .pulsante{align-self:stretch;display:block}
+ .logo{font-size:min(12.6vw,80px);line-height:1;letter-spacing:-.05em;filter:drop-shadow(4px 0 var(--bordo)) drop-shadow(-4px 0 var(--bordo)) drop-shadow(0 4px var(--bordo)) drop-shadow(0 -4px var(--bordo))}
+ .motto{font-size:24px;line-height:28px}
+}
+@media(min-width:660px) and (max-width:1280px){
+ .stelle{grid-template-columns:minmax(0,1fr)}
+ .stelle li{display:grid;grid-template-columns:368px minmax(0,560px);gap:32px;align-items:center}
+ .stelle img{height:380px;object-fit:none}
+}
+@media(min-width:440px) and (max-width:659px){.stelle img{max-width:368px}}
+</style>
+</head>
+<body class="b">
+<main>
+<ul class="muro">
+<li class="apertura"><header><a class="lingua" href="../" hreflang="it" lang="it">Italiano</a></header><h1><span class="logo">Randomica</span> <span class="motto">Let chance decide</span></h1>
+<p class="intro">Randomica is an Android app that packs ten ways to choose at random, drawn in 16-bit pixel art, with music and sound effects straight out of a retro game console.</p>
+<a class="pulsante" href="https://play.google.com/store/apps/details?id=com.onetapcore.randomica">Open on Google Play</a><p class="piccolo">Free, with ads. In-app purchases. Android 7.0 or later.</p>
+<h2 class="dieci">Ten ways to choose at random</h2></li>
+<li class="m-neon"><img src="../img/en/moneta-scena.png" alt="Heads or Tails in Randomica: the neon coin shows heads" width="360" height="462" decoding="async"><div class="targa"><h3>Heads or Tails</h3><p>Flip a coin with a flick of your finger, a tap of the button or a shake of your phone.</p></div></li><li class="m-emerald"><img src="../img/en/dadi-scena.png" alt="Randomica’s dice in the tray, with the total of the roll" width="360" height="462" decoding="async"><div class="targa"><h3>Dice</h3><p>d4, d6, d8, d10, d12, d20 and d100. Up to ten at a time, with the total and an optional modifier. They really roll, powered by physics.</p></div></li><li class="m-candy"><img src="../img/en/ruota-scena.png" alt="Randomica’s wheel with the options for dinner" width="360" height="462" loading="lazy" decoding="async"><div class="targa"><h3>Spin the Wheel</h3><p>The slices are your own options. Give it a spin with your finger.</p></div></li><li class="m-obsidian"><img src="../img/en/palla-scena.png" alt="Randomica’s Answer Orb with the answer in the liquid" width="360" height="462" loading="lazy" decoding="async"><div class="targa"><h3>Answer Orb</h3><p>Ask a yes-or-no question and wait for the answer to float up through the liquid.</p></div></li><li class="m-cosmos"><img src="../img/en/estrazione-scena.png" alt="Randomica’s machine drawing a number from 1 to 90" width="360" height="462" loading="lazy" decoding="async"><div class="targa"><h3>Number Draw</h3><p>A random number, from 1 up to any number you like. If you like, with no repeats.</p></div></li><li class="m-paper"><img src="../img/en/sfera-scena.png" alt="Randomica’s Crystal Ball picks one of the options" width="360" height="462" loading="lazy" decoding="async"><div class="targa"><h3>Crystal Ball</h3><p>Type in your options, hold your finger on the ball or trace circles on it, and one of them appears in the mist.</p></div></li><li class="m-classic"><img src="../img/en/cappello-scena.png" alt="Randomica’s top hat with the slip that was drawn" width="360" height="462" loading="lazy" decoding="async"><div class="targa"><h3>Out of a Hat</h3><p>Put names, items or numbers in the top hat and draw a slip of paper.</p></div></li><li class="m-arcane"><img src="../img/en/carte-scena.png" alt="Five cards drawn from the deck in Randomica" width="360" height="462" loading="lazy" decoding="async"><div class="targa"><h3>Draw a Card</h3><p>A shuffled 52-card deck, with jokers if you want them.</p></div></li><li class="m-brass"><img src="../img/en/squadre-scena.png" alt="Teams drawn in Randomica" width="360" height="434" loading="lazy" decoding="async"><div class="targa"><h3>Teams &amp; Turns</h3><p>Pick who’s up, put everyone in order or split into balanced teams, using your friends’ names.</p></div></li><li class="m-candy"><img src="../img/en/pagliuzze-scena.png" alt="Randomica’s straws held in the glove" width="360" height="462" loading="lazy" decoding="async"><div class="targa"><h3>Draw Straws</h3><p>Two to ten players, one straw each. Who gets the short one?</p></div></li></ul>
+<section class="cielo"><h2>Horoscope, Tarot and Crystals</h2>
+<ul class="stelle"><li><img src="../img/en/oroscopo.png" alt="Randomica’s horoscope page for Leo" width="360" height="525" loading="lazy" decoding="async"><div><h3>Daily horoscope</h3><p>Today’s horoscope for your sign is free, every day, right on the app’s first screen. It’s written from the real sky: the Sun, the Moon and the planets are calculated on your phone, offline.</p></div></li><li><img src="../img/en/tarocchi.png" alt="Three Tarot cards in Randomica: past, present and tendency" width="360" height="525" loading="lazy" decoding="async"><div><h3>Tarot</h3><p>Two 78-card decks in pixel art, the Marseille deck and a modern one. Your first three-card reading is free.</p></div></li><li><img src="../img/en/cristalli.png" alt="The Crystals’ stones fallen in the circle in Randomica" width="360" height="525" loading="lazy" decoding="async"><div><h3>Crystals</h3><p>Thirteen stones cast into the circle with a swipe or a shake of your phone, then read by where they land.</p></div></li></ul>
+<p class="nota">Full Tarot, with the card of the day and the Celtic Cross, the horoscope for the days ahead, the rising sign calculator and Crystals are in the Mystic bundle, an in-app purchase. These readings are for entertainment, not predictions.</p></section>
+<section class="temi"><h2>Nine themes</h2><p>“Midnight Velvet” is included; the other eight are in-app purchases. They change the colors, graphics, fonts and music, never the results.</p><ul class="monete"><li><i class="moneta" style="--c:0"></i><span>Midnight Velvet</span></li><li><i class="moneta" style="--c:1"></i><span>Emerald &amp; Gold</span></li><li><i class="moneta" style="--c:2"></i><span>Neon Nights</span></li><li><i class="moneta" style="--c:3"></i><span>Arcana</span></li><li><i class="moneta" style="--c:4"></i><span>Cosmos</span></li><li><i class="moneta" style="--c:5"></i><span>Candy Pop</span></li><li><i class="moneta" style="--c:6"></i><span>Brass &amp; Steam</span></li><li><i class="moneta" style="--c:7"></i><span>Paper &amp; Wood</span></li><li><i class="moneta" style="--c:8"></i><span>Obsidian</span></li></ul></section>
+<section class="coppia"><div><h2>Real randomness</h2><p>Results come from your phone’s cryptographic random number generator, the same one used for passwords. For the dice, the physics of the roll decides, from a random start.</p><a class="pulsante" href="https://play.google.com/store/apps/details?id=com.onetapcore.randomica">Open on Google Play</a><p class="piccolo">Free, with ads. In-app purchases. Android 7.0 or later.</p></div>
+<div><h2>At a glance</h2><dl class="breve"><div><dt>Price</dt><dd>Free, with ads. Optional in-app purchases.</dd></div><div><dt>Account</dt><dd>Not needed.</dd></div><div><dt>Connection</dt><dd>Works offline too.</dd></div><div><dt>Your data</dt><dd>Lists, history and settings stay on your phone.</dd></div><div><dt>Devices</dt><dd>Phones and tablets with Android 7.0 or later.</dd></div><div><dt>Languages</dt><dd>Ten, including English, Italian, Spanish, Portuguese, French, German, Chinese and Korean.</dd></div><div><dt>On Google Play</dt><dd>Since November 8, 2026.</dd></div><div><dt>Developer</dt><dd><a href="https://play.google.com/store/apps/developer?id=One+Tap+Core">One Tap Core</a></dd></div></dl></div></section>
+</main>
+<footer>
+<p class="collegamenti"><a href="https://artunx.github.io/randomica-legal/en/">Privacy policy</a> <a href="https://artunx.github.io/randomica-legal/en/terms/">Terms and conditions</a> <a href="mailto:onetapcoresupport@gmail.com">Support</a> <a class="lingua" href="../" hreflang="it" lang="it">Italiano</a></p>
+<p>Randomica, One Tap Core. This page uses no cookies and no analytics. Google Play is a trademark of Google LLC.</p>
+</footer>
+</body>
+</html>
