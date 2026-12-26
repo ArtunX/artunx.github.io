@@ -54,7 +54,7 @@ a{color:inherit;text-underline-offset:4px}
 .logo{white-space:nowrap}
 .intro{font-size:24px;line-height:1.4}
 .piccolo,.nota,footer{font-size:18px}
-.moneta{background-image:url(../img/monete.png);background-size:calc(var(--w)*9)}
+.moneta{background-image:url(../img/monete.png);background-size:calc(var(--w)*12)}
 .pulsante{display:inline-block;padding:14px 26px;font-size:24px;line-height:28px;text-decoration:none;text-align:center}
 .breve div{display:grid;grid-template-columns:160px 1fr;gap:4px 16px;padding:10px 0}
 .collegamenti{display:flex;flex-wrap:wrap;gap:0 24px}
@@ -95,13 +95,13 @@ h2{margin-bottom:24px}
 .nota{margin-top:28px;max-width:62em}
 .temi{background:var(--sopra)}
 .temi h2,.coppia h2,dt{color:var(--vivo)}
-.monete{display:grid;grid-template-columns:repeat(9,1fr);gap:16px;margin-top:28px;text-align:center}
+.monete{display:grid;grid-template-columns:repeat(6,1fr);gap:28px 16px;margin-top:28px;text-align:center}
 .monete .moneta{--w:96px;margin:0 auto 8px}
 .coppia{display:grid;grid-template-columns:1fr 1fr;gap:56px;background:var(--sotto)}
 .breve div{border-top:4px solid var(--carta)}
 .breve div:first-child{border:0;padding-top:0}
 footer{padding:16px 56px 40px;color:var(--tenue)}
-@media(max-width:1280px){.stelle{grid-template-columns:repeat(3,minmax(0,1fr))}.muro{grid-template-columns:repeat(2,minmax(0,1fr))}.muro li>img{width:100%;height:auto;aspect-ratio:360/424}.monete{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}}
+@media(max-width:1280px){.stelle{grid-template-columns:repeat(3,minmax(0,1fr))}.muro{grid-template-columns:repeat(2,minmax(0,1fr))}.muro li>img{width:100%;height:auto;aspect-ratio:360/424}}
 @media(max-width:760px){
  .muro,.stelle,.coppia{grid-template-columns:minmax(0,1fr)}
  .apertura{grid-column:auto;padding:64px 16px 40px}
@@ -132,7 +132,7 @@ footer{padding:16px 56px 40px;color:var(--tenue)}
 <section class="cielo"><h2>Horoscope, Tarot and Crystals</h2>
 <ul class="stelle"><li><img src="../img/en/oroscopo.png" alt="Randomica’s horoscope page for Leo" width="360" height="525" loading="lazy" decoding="async"><div><h3>Daily horoscope</h3><p>Today’s horoscope for your sign is free, every day, right on the app’s first screen. It’s written from the real sky: the Sun, the Moon and the planets are calculated on your phone, offline.</p></div></li><li><img src="../img/en/tarocchi.png" alt="Three Tarot cards in Randomica: past, present and tendency" width="360" height="525" loading="lazy" decoding="async"><div><h3>Tarot</h3><p>Two 78-card decks in pixel art, the Marseille deck and a modern one. Your first three-card reading is free.</p></div></li><li><img src="../img/en/cristalli.png" alt="The Crystals’ stones fallen in the circle in Randomica" width="360" height="525" loading="lazy" decoding="async"><div><h3>Crystals</h3><p>Thirteen stones cast into the circle with a swipe or a shake of your phone, then read by where they land.</p></div></li></ul>
 <p class="nota">Full Tarot, with the card of the day and the Celtic Cross, the horoscope for the days ahead, the rising sign calculator and Crystals are in the Mystic bundle, an in-app purchase. These readings are for entertainment, not predictions.</p></section>
-<section class="temi"><h2>Nine themes</h2><p>“Midnight Velvet” is included; the other eight are in-app purchases. They change the colors, graphics, fonts and music, never the results.</p><ul class="monete"><li><i class="moneta" style="--c:0"></i><span>Midnight Velvet</span></li><li><i class="moneta" style="--c:1"></i><span>Emerald &amp; Gold</span></li><li><i class="moneta" style="--c:2"></i><span>Neon Nights</span></li><li><i class="moneta" style="--c:3"></i><span>Arcana</span></li><li><i class="moneta" style="--c:4"></i><span>Cosmos</span></li><li><i class="moneta" style="--c:5"></i><span>Candy Pop</span></li><li><i class="moneta" style="--c:6"></i><span>Brass &amp; Steam</span></li><li><i class="moneta" style="--c:7"></i><span>Paper &amp; Wood</span></li><li><i class="moneta" style="--c:8"></i><span>Obsidian</span></li></ul></section>
+<section class="temi"><h2>Twelve themes</h2><p>“Midnight Velvet” is included; the other eleven are in-app purchases, and three are for Christmas. Themes change colors, graphics, fonts and music, never the results.</p><ul class="monete"><li><i class="moneta" style="--c:0"></i><span>Midnight Velvet</span></li><li><i class="moneta" style="--c:1"></i><span>Emerald &amp; Gold</span></li><li><i class="moneta" style="--c:2"></i><span>Neon Nights</span></li><li><i class="moneta" style="--c:3"></i><span>Arcana</span></li><li><i class="moneta" style="--c:4"></i><span>Cosmos</span></li><li><i class="moneta" style="--c:5"></i><span>Candy Pop</span></li><li><i class="moneta" style="--c:6"></i><span>Brass &amp; Steam</span></li><li><i class="moneta" style="--c:7"></i><span>Paper &amp; Wood</span></li><li><i class="moneta" style="--c:8"></i><span>Obsidian</span></li><li><i class="moneta" style="--c:9"></i><span>Christmas Eve</span></li><li><i class="moneta" style="--c:10"></i><span>Gingerbread</span></li><li><i class="moneta" style="--c:11"></i><span>Snow &amp; Holly</span></li></ul></section>
 <section class="coppia"><div><h2>Real randomness</h2><p>Results come from your phone’s cryptographic random number generator, the same one used for passwords. For the dice, the physics of the roll decides, from a random start.</p><a class="pulsante" href="https://play.google.com/store/apps/details?id=com.onetapcore.randomica">Open on Google Play</a><p class="piccolo">Free, with ads. In-app purchases. Android 7.0 or later.</p></div>
 <div><h2>At a glance</h2><dl class="breve"><div><dt>Price</dt><dd>Free, with ads. Optional in-app purchases.</dd></div><div><dt>Account</dt><dd>Not needed.</dd></div><div><dt>Connection</dt><dd>Works offline too.</dd></div><div><dt>Your data</dt><dd>Lists, history and settings stay on your phone.</dd></div><div><dt>Devices</dt><dd>Phones and tablets with Android 7.0 or later.</dd></div><div><dt>Languages</dt><dd>Ten, including English, Italian, Spanish, Portuguese, French, German, Chinese and Korean.</dd></div><div><dt>On Google Play</dt><dd>Since November 8, 2026.</dd></div><div><dt>Developer</dt><dd><a href="https://play.google.com/store/apps/developer?id=One+Tap+Core">One Tap Core</a></dd></div></dl></div></section>
 </main>
